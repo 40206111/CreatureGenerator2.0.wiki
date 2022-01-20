@@ -12,3 +12,6 @@ Hierarchy of Body Parts
 Last time I stored the skeleton as a list of dictionaries, each dictionary having the name of the body part (e.g. "leg") and that dictionary would have a list of lists of vector 3s, each list being a separate list of the points that make up one of the legs. This was an attempt to manage the Hierarchy goals, but was unsuccessful.
 
 This time I think I should start from the body and add other parts of the skeleton as children of that.
+
+It might make sense to think of these as animation bones. The skin can then be generated around these and hopefully animate later.
+I should draw a picture to show what I mean.
