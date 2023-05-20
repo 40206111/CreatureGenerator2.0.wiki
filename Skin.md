@@ -17,3 +17,5 @@ To test this initially I shall start with two points and use marching squares to
 There are 15 possible forms a cube can take in marching cubes. I shall be storing the points for all these and how to render their mesh and making a script (MarchingCubes.cs) that will take a set of points and return data needed for the mesh.
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/MarchingCubes.svg/1920px-MarchingCubes.svg.png)
 [Source](https://en.wikipedia.org/wiki/Marching_cubes#/media/File:MarchingCubes.svg)
+
+It is imperative I remember that these will also need to work in their rotated forms.
