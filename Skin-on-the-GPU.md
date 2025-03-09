@@ -1,2 +1,8 @@
-
+# Description
 The marching cubes mesh generation can be done in parallel so I reckon I should be able to do it with compute shaders on the GPU.
+# Goals
+* Speed up the time it takes to generate the skin mesh so I make larger more complex creatures
+* Learn how to use compute shaders in Unity
+# Process
+I am using this tutorial as reference for how to use compute shaders in Unity:
+* [Compute Shaders Tutorial](https://catlikecoding.com/unity/tutorials/basics/compute-shaders/)
