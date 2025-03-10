@@ -7,4 +7,4 @@ The marching cubes mesh generation can be done in parallel so I reckon I should 
 I am using this tutorial as reference for how to use compute shaders in Unity:
 * [Compute Shaders Tutorial](https://catlikecoding.com/unity/tutorials/basics/compute-shaders/)
 
-I  think I want the compute shader to generate the grid of points used to make the cubes for marching cubes and then use that to return the correct mesh data.
+I  think I want the compute shader to generate the grid of points used to make the cubes for marching cubes and then use that to return the correct mesh data. ( this is out of the scope of this task but I think I could also calculate the skeleton shape on the GPU )
